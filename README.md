@@ -137,7 +137,7 @@ motto: "Automate Everything."
 ### ⚡ MISSION LOG — Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#35](https://github.com/nothariharan/continuum/pull/35) in [nothariharan/continuum](https://github.com/nothariharan/continuum)
+1. ❌ Closed PR [#1](https://github.com/maannaan/gate-hijack/pull/1) in [maannaan/gate-hijack](https://github.com/maannaan/gate-hijack)
 <!--END_SECTION:activity-->
 
 <br/>
